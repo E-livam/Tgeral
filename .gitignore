@@ -1,0 +1,40 @@
+```
+# Android/Gradle
+.gradle/
+build/
+app/build/
+*.apk
+*.aar
+*.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Logs
+*.log
+*.out
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python (if any Python files exist in project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+```
